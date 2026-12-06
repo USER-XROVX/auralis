@@ -1,0 +1,6 @@
+{
+  "name": "Auralis",
+  "description": "Professional liquid glass music player with AI equalizer and AI reverb remix studio",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer specular caustic glass border -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#88FFFFFF"
+                android:centerColor="#444CEBFF"
+                android:endColor="#339B6DFF" />
+        </shape>
+    </item>
+    <!-- Inner frosted dark liquid glass body -->
+    <item
+        android:bottom="1.5dp"
+        android:left="1.5dp"
+        android:right="1.5dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="26.5dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#D6141E36"
+                android:centerColor="#CC0C1428"
+                android:endColor="#D6171230" />
+        </shape>
+    </item>
+</layer-list>
